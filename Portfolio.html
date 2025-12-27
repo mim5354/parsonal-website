@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</head>
+<body>
+    <!-- navber start -->
+
+<div class="bg-green-300">
+
+<div class="navbar bg-green-300 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Portfolio.html">Portfolio</a></li>
+      <li><a href="Service.html">Service</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">Personal Information</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="About.html">About</a></li>
+      <li><a href="Portfolio.html">Portfolio</a></li>
+      <li><a href="Service.html">Service</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    
+    </ul>
+  </div>
+ 
+</div>
+
+
+
+</div>
+
+     <!-- navber end -->
+       <!-- page taitel section start -->
+
+<div class="hero bg-base-200 min-h-screen">
+  <div class="hero-content text-center">
+    <div class="max-w-md">
+      
+<h1 class="mb-4 text-3xl font-bold text-heading md:text-5xl lg:text-6xl"><span class="text-transparent bg-clip-text bg-gradient-to-r to-emerald-600 from-sky-400">Personal</span> Portfolio</h1>
+<p class="text-lg font-normal text-body lg:text-xl"></p>
+
+      
+    </div>
+  </div>
+</div>
+
+       <!-- page taittle section end -->
+        <!-- personal information start -->
+
+        <!-- Personal Information -->
+    <section class="bg-white p-6 rounded-lg shadow mb-6">
+      <h2 class="text-2xl font-bold mb-4">Personal Information</h2>
+      <ul class="space-y-2">
+        <li><strong>Name:</strong> Sabira Islam</li>
+        <li><strong>Email:</strong> sabiraislam@gamil.com</li>
+        <li><strong>Phone:</strong> 017735333</li>
+        <li><strong>Address:</strong> 123 Main St, City</li>
+      </ul>
+    </section>
+
+    <!-- Special Skills -->
+    <section class="bg-white p-6 rounded-lg shadow mb-6">
+      <h2 class="text-2xl font-bold mb-4">Special Skills</h2>
+      <ul class="list-disc list-inside space-y-1">
+        <li>JavaScript / Tailwind CSS</li>
+        <li>React / Vue.js</li>
+        <li>UI/UX Design</li>
+      </ul>
+    </section>
+
+    <!-- Training -->
+    <section class="bg-white p-6 rounded-lg shadow mb-6">
+      <!-- Open the modal using ID.showModal() method -->
+<button class="btn" onclick="my_modal_1.showModal()">Open Certification</button>
+<dialog id="my_modal_1" class="modal">
+  <div class="modal-box">
+    <div class="card bg-base-100 w-96 shadow-sm">
+  <figure>
+    <img
+      src="asset/c1.jpg"
+      alt="Shoes" />
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Certificat</h2>
+    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <div class="card-actions justify-end">
+     
+    </div>
+  </div>
+</div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn bg-red-800">Close</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+      <ul class="space-y-2">
+        <li>Front-End Development Bootcamp - 2024</li>
+        <li>Advanced JavaScript Workshop - 2023</li>
+      </ul>
+    </section>
+
+    <!-- Working Experience -->
+    <section class="bg-white p-6 rounded-lg shadow mb-6">
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="text-2xl font-bold">Working Experience</h2>
+        <button onclick="openModal()" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">
+          Add Experience
+        </button>
+      </div>
+      <ul id="experienceList" class="space-y-2">
+        <li><strong>Front-End Developer</strong> - ABC Corp (2023 - Present)</li>
+        <li><strong>Intern</strong> - XYZ Ltd (2022 - 2023)</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center">
+    <div class="bg-white rounded-lg p-6 w-96 relative">
+      <h3 class="text-xl font-bold mb-4">Add Work Experience</h3>
+      <form id="experienceForm" class="space-y-4">
+        <input type="text" placeholder="Job Title" id="jobTitle" class="w-full border rounded px-3 py-2">
+        <input type="text" placeholder="Company" id="company" class="w-full border rounded px-3 py-2">
+        <input type="text" placeholder="Duration" id="duration" class="w-full border rounded px-3 py-2">
+        <div class="flex justify-end space-x-2">
+          <button type="button" onclick="closeModal()" class="px-4 py-2 bg-gray-400 rounded hover:bg-gray-500">Cancel</button>
+          <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">Add</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    const form = document.getElementById('experienceForm');
+    const experienceList = document.getElementById('experienceList');
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      form.reset();
+    }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const jobTitle = document.getElementById('jobTitle').value;
+      const company = document.getElementById('company').value;
+      const duration = document.getElementById('duration').value;
+      const li = document.createElement('li');
+      li.innerHTML = `<strong>${jobTitle}</strong> - ${company} (${duration})`;
+      experienceList.appendChild(li);
+      closeModal();
+    });
+  </script>
+
+         <!-- personal informatin end -->
+      
+     <!-- Footer st-->
+  <footer class="bg-yellow-800 text-white p-4 text-center">
+    <span id="liveTime"></span>
+  </footer>
+
+  <script>
+    const liveTime = document.getElementById('liveTime');
+
+    function updateTime() {
+      const now = new Date();
+      const formattedTime = now.toLocaleString(); // e.g., "12/22/2025, 10:30:15 PM"
+      liveTime.textContent = formattedTime;
+    }
+
+    // Update every second
+    setInterval(updateTime, 1000);
+    updateTime(); // initial call
+  </script>
+      
+      <!-- footer end -->
+</body>
+</html>
